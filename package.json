@@ -14,7 +14,8 @@
     "typecheck": "cf workers types && vp check --no-fmt --no-lint",
     "db:init": "bash scripts/db/init.sh",
     "db:drop": "bash scripts/db/drop.sh",
-    "pj:init": "bash scripts/pj/main.sh"
+    "pj:init": "bash scripts/pj/main.sh",
+    "dev:setup": "pnpm install && pnpm pj:init && pnpm dev"
   },
   "devDependencies": {
     "@cloudflare/oxlint-config": "0.3.0",
