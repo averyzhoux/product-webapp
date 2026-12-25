@@ -10,5 +10,9 @@ dist/
 *.log
 .DS_Store
 
-cloudflare.worker.ts
+/cloudflare.worker.ts
 .uitest/
+tmp
+
+
+.pylibs

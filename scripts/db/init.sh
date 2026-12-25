@@ -1,5 +1,5 @@
 DIR="$(cd "$(dirname "$0")" && pwd)"
-. "$DIR/o.sh"
+. "$DIR/tips.sh"
 
 cf d1 raw $DB --sql="$(cat db/schema.sql)" $LOCAL
 cf d1 raw $DB --sql="$(cat db/seeds/1.sql)" $LOCAL
