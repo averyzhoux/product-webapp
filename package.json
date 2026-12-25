@@ -2,6 +2,7 @@
   "name": "demo-website",
   "private": true,
   "type": "module",
+   "packageManager": "pnpm@12.30.1",
   "scripts": {
     "dev": "cf dev",
     "build": "cf build",
@@ -12,7 +13,8 @@
     "preview": "npx vp preview",
     "typecheck": "cf workers types && vp check --no-fmt --no-lint",
     "db:init": "bash scripts/i.sh",
-    "db:drop": "bash scripts/s.sh"
+    "db:drop": "bash scripts/s.sh",
+    "pj:init":"echo 1"
   },
   "devDependencies": {
     "@cloudflare/oxlint-config": "0.3.0",
